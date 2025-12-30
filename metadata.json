@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Empolish: Polish in Context",
+  "description": "An interactive Polish language learning course focused on context, sounds, and AI-driven practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
